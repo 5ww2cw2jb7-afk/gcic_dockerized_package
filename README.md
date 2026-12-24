@@ -4,7 +4,7 @@
 
 遺伝子を起点としたシス制御アイランドの同定・解析ツール
 
-![publication](https://img.shields.io/badge/publication-2026-blue) ![platform](https://img.shields.io/badge/platform-Docker-2496ED) ![interface](https://img.shields.io/badge/interface-Shiny-276DC3) ![Python](https://img.shields.io/badge/Python-3.10.12-brightgreen) ![R](https://img.shields.io/badge/R-4.3.2-brightgreen) ![license](https://img.shields.io/badge/use-academic%20%2F%20non--commercial-orange)
+![publication](https://img.shields.io/badge/publication-2026-blue) ![platform](https://img.shields.io/badge/platform-Docker-2496ED) ![interface](https://img.shields.io/badge/interface-Shiny-276DC3) ![Python](https://img.shields.io/badge/Python-3.10.12-brightgreen) ![R](https://img.shields.io/badge/R-4.3.2-brightgreen)
 
 Developed by **Ohmori Lab**
 
