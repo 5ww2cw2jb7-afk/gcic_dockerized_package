@@ -1,124 +1,90 @@
 # GCIC Shiny App
 
-This repository provides a Shiny-based web application for GCIC analysis.
-The application is distributed as a Docker container to ensure full
-reproducibility across operating systems.
+**Gene-centered identification of cis-regulatory islands**
 
----
+遺伝子を起点としたシス制御アイランドの同定・解析ツール
 
-## Associated Paper
+![publication](https://img.shields.io/badge/publication-2026-blue) ![platform](https://img.shields.io/badge/platform-Docker-2496ED) ![interface](https://img.shields.io/badge/interface-Shiny-276DC3) ![Python](https://img.shields.io/badge/Python-3.10.12-brightgreen) ![R](https://img.shields.io/badge/R-4.3.2-brightgreen) ![license](https://img.shields.io/badge/use-academic%20%2F%20non--commercial-orange)
 
-This repository accompanies the following paper:
+Developed by **Ohmori Lab**
 
-**"Gene-centered identification of cis-regulatory islands highlights regulatory landscapes complementary to motif-centric approaches"**  
-*BMC Genomics, 2026*
+## Access / アクセス
 
+- [Associated publication — BMC Genomics (2026)](https://doi.org/10.1186/s12864-026-12846-0)
+- [Input data — Zenodo (FASTA/BED)](https://doi.org/10.5281/zenodo.18111654)
+- [Installation and usage / インストール・使用方法](#installation--usage--インストール・使用方法)
+- [Citation / 引用方法](CITATION.cff)
+
+## Overview / 概要
+
+GCIC Shiny App provides an interactive R Shiny interface to a Python-based GCIC analysis pipeline. Docker provides a consistent execution environment across operating systems for reproducible research.
+
+GCIC解析を行うためのR Shinyベースのアプリケーションです。Pythonによる解析パイプラインを備え、Dockerを用いてOS間で再現性のある実行環境を提供します。
+
+## Associated Publication / 関連論文
+
+**Gene-centered identification of cis-regulatory islands highlights regulatory landscapes complementary to motif-centric approaches**  
+*BMC Genomics*, 2026.  
 https://doi.org/10.1186/s12864-026-12846-0
 
----
+## Installation & Usage / インストール・使用方法
 
-## Overview
+### Prerequisites / 必要環境
 
-- Interactive Shiny application (R)
-- Computational pipeline implemented in Python
-- OS-independent execution via Docker
-- Designed for reproducible research and publication
+- Docker Desktop (macOS / Windows), or Docker Engine (Linux) with Docker Compose.
+- Start Docker before running the application.
 
----
+### Input Data / 入力データ
 
-## Reproducibility (Docker)
+Large FASTA/BED inputs are distributed separately via [Zenodo](https://doi.org/10.5281/zenodo.18111654). Download the required files into the repository root before starting the application.
 
-### Prerequisites
-- Docker Desktop (macOS / Windows)  
-  or Docker Engine (Linux)
+Example filenames:
 
-Docker Desktop must be running before executing the commands below.
+- `gene_regions.5prime.fa`
+- `gene_regions.bed`
+- `ATgene_regions.5prime.fa`
+- `ATgene_regions.bed`
 
-### Build and Run
+### Build and Run / 起動方法
+
+From the repository root, run:
 
 ```bash
 docker compose up --build -d
 ```
 
-Open the application in a web browser:
+Open [http://localhost:3838/gcic/](http://localhost:3838/gcic/) in your browser after the container starts.
 
-```
-http://localhost:3838/gcic/
-```
+### Outputs / 出力
 
-### Outputs
-- All result files are written to the host directory:
-  ```
-  ./results/
-  ```
-  (mounted into the container at runtime)
+Results are saved in `./results/` on the host, using a directory mounted into the container.
 
----
+## Recorded Environment / 記録された実行環境
 
-## Recorded Environment
+| Component | Version |
+| --- | --- |
+| Docker | 29.1.3 |
+| Docker Compose | v2.40.3-desktop.1 |
+| Base image | `rocker/shiny:4.3.2` |
+| R | 4.3.2 (2023-10-31) |
+| Python | 3.10.12 |
 
-- Docker: 29.1.3  
-- Docker Compose: v2.40.3-desktop.1  
-- Base image: rocker/shiny:4.3.2
+Python dependency versions are pinned in `requirements.txt`.
 
-### R
-- R version 4.3.2 (2023-10-31)
+## Reference Data / 参照データ
 
-### Python
-- Python 3.10.12
-- Python dependencies are fully pinned in `requirements.txt`
+The application includes `motifs.txt`, a processed collection of motif information extracted and reorganized from publicly available PLACE entries. It is not the complete original PLACE database; the original database files are not redistributed here.
 
----
+For the full resource, consult the [official PLACE database](https://rapdb.dna.naro.go.jp/PLACE/?action=newplace).
 
-## Input Data (FASTA/BED)
+Please cite the original PLACE publication when using this application or its motif information:
 
-This repository does not include large input data files.
+Higo, K., Ugawa, Y., Iwamoto, M. and Korenaga, T. (1999). Plant cis-acting regulatory DNA elements (PLACE) database: 1999. *Nucleic Acids Research*, 27(1), 297–300.
 
-The FASTA and BED files required to run this application are available on Zenodo:
+## License / 利用条件
 
-[Zenodo dataset (FASTA/BED files)](https://doi.org/10.5281/zenodo.18111654)
+Use is restricted to academic and non-commercial purposes. Commercial use requires prior written permission from the author. Refer to the repository's license file for the full terms.
 
-Example file names:
+## Citation / 引用方法
 
-- gene_regions.5prime.fa
-- gene_regions.bed
-- ATgene_regions.5prime.fa
-- ATgene_regions.bed
-
-Please download these files and place them in the repository root directory before running the application.
-
----
-
-## Reference Data (PLACE-derived motifs)
-
-This application uses motif data derived from the PLACE database (plant cis-acting regulatory DNA elements).
-
-The original PLACE database files are not included or redistributed in this repository.
-
-Instead, a processed dataset (`motifs.txt`) is provided, which was generated by extracting and restructuring motif information from publicly available PLACE entries for use in this application.
-
-This processed dataset does not represent the complete PLACE database in its original form.
-
-Users requiring the full dataset should refer to the official PLACE database:
-
-https://rapdb.dna.naro.go.jp/PLACE/?action=newplace
-
-If you use this application or the underlying motif information, please cite the original PLACE database:
-
-Higo, K., Ugawa, Y., Iwamoto, M. and Korenaga, T.  
-"Plant cis-acting regulatory DNA elements (PLACE) database: 1999"  
-Nucleic Acids Research, 27(1), 297–300.
-
----
-
-## License
-
-This software is available for academic and non-commercial use only.
-Commercial use requires prior written permission from the author.
-See the LICENSE file for details.
-
----
-
-## Citation
-If you use this software in your research, please cite it as described in
-`CITATION.cff`.
+When using GCIC in research, follow the citation instructions in [CITATION.cff](CITATION.cff) and cite the relevant data sources.
