@@ -1,23 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this software in your research, please cite our paper."
+message: "If you use GCIC in your research, please cite the original publication, the specific software version used, and the relevant data sources."
 
 title: "GCIC: Dockerized Shiny application for GCIC analysis"
+type: software
 
 authors:
   - family-names: Ohmori
     given-names: Yoshihiro
 
 version: "1.0.0"
-date-released: 2026-04-09
+date-released: "2026-04-09"
 
 repository-code: "https://github.com/5ww2cw2jb7-afk/gcic_dockerized_package"
 
-license:  "Proprietary"
+license-url: "https://github.com/5ww2cw2jb7-afk/gcic_dockerized_package/blob/main/LICENSE.txt"
 
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.18111654"
-    description: "Dataset for GCIC analysis"
+keywords:
+  - bioinformatics
+  - cis-regulatory islands
+  - cis-regulatory elements
+  - plant genomics
+  - Shiny
+  - Docker
 
 preferred-citation:
   type: article
@@ -27,4 +31,13 @@ preferred-citation:
       given-names: Yoshihiro
   journal: "BMC Genomics"
   year: 2026
-  note: "Accepted for publication"
+  volume: 27
+  doi: "10.1186/s12864-026-12846-0"
+
+references:
+  - type: dataset
+    title: "Input FASTA and BED files for GCIC analysis"
+    authors:
+      - family-names: Ohmori
+        given-names: Yoshihiro
+    doi: "10.5281/zenodo.18111654"
