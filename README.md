@@ -83,7 +83,13 @@ Higo, K., Ugawa, Y., Iwamoto, M. and Korenaga, T. (1999). Plant cis-acting regul
 
 ## License / 利用条件
 
-Use is restricted to academic and non-commercial purposes. Commercial use requires prior written permission from the author. Refer to the repository's license file for the full terms.
+GCIC is available for non-commercial academic research and educational purposes under [LICENSE.txt](LICENSE.txt).
+Commercial use requires prior written permission from the author.
+Third-party materials remain subject to their respective terms.
+
+GCICは非商用の学術研究および教育目的で利用できます。
+商用利用には著者の事前の書面による許可が必要です。
+第三者の資料にはそれぞれの利用条件が適用されます。
 
 ## Citation / 引用方法
 
