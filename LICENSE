@@ -1,16 +1,49 @@
+GCIC Shiny App — Non-commercial Academic and Educational Use License
+
 Copyright (c) 2026 Yoshihiro Ohmori
+All rights reserved for the original GCIC software components to which
+the author holds the relevant rights.
 
-All rights reserved.
+1. Scope
 
-Permission is hereby granted to use this software for academic and non-commercial research purposes only.
+This license applies to the original GCIC software components.
+Third-party data, annotations, motif information, software, dependencies
+and other materials used by or included with GCIC remain subject to
+their respective rights, licenses and terms of use. This license neither
+grants additional rights to third-party materials nor restricts rights
+independently granted by their respective providers or applicable law.
 
-Non-commercial use includes use by academic institutions, non-profit organizations, and individual researchers for research and educational purposes.
+2. Permitted use
 
-Commercial use of this software, in whole or in part, including but not limited to use in for-profit services, products, or consulting, is strictly prohibited without prior written permission from the author.
+Permission is granted to use this software free of charge for
+non-commercial academic research and educational purposes.
+This includes use by academic institutions, non-profit organizations
+and individual researchers for such purposes.
 
-No part of this software may be reproduced, distributed, or modified for commercial purposes without explicit permission.
+3. Commercial use
 
-For commercial licensing inquiries, please contact:
+Commercial use of the original GCIC software, in whole or in part,
+including use in for-profit services, products or consulting, requires
+prior written permission from the author.
+
+Reproduction, distribution or modification of the original GCIC
+software for commercial purposes also requires prior written permission,
+except to the extent otherwise permitted by applicable law or the
+applicable terms of the hosting platform. These restrictions do not
+override independently applicable third-party licenses or rights.
+
+4. Inquiries
+
+For commercial licensing inquiries:
 ayohmori@g.ecc.u-tokyo.ac.jp
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+5. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. TO THE EXTENT PERMITTED BY APPLICABLE LAW, IN NO
+EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
