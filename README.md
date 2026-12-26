@@ -4,7 +4,7 @@
 
 遺伝子を起点としたシス制御アイランドの同定・解析ツール
 
-![publication](https://img.shields.io/badge/publication-2026-blue) ![platform](https://img.shields.io/badge/platform-Docker-2496ED) ![interface](https://img.shields.io/badge/interface-Shiny-276DC3) ![Python](https://img.shields.io/badge/Python-3.10.12-brightgreen) ![R](https://img.shields.io/badge/R-4.3.2-brightgreen)
+![publication](https://img.shields.io/badge/publication-2026-blue) ![platform](https://img.shields.io/badge/platform-Docker-2496ED) ![interface](https://img.shields.io/badge/interface-Shiny-276DC3) ![Python](https://img.shields.io/badge/Python-3.10.12-brightgreen) ![R](https://img.shields.io/badge/R-4.3.2-brightgreen) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662104.svg)](https://doi.org/10.5281/zenodo.25662104)
 
 Developed by **Ohmori Lab**
 
@@ -14,6 +14,8 @@ Developed by **Ohmori Lab**
 - [Input data — Zenodo (FASTA/BED)](https://doi.org/10.5281/zenodo.18111654)
 - [Installation and usage / インストール・使用方法](#installation--usage--インストール・使用方法)
 - [Citation / 引用方法](CITATION.cff)
+- [GitHub Release v1.0.0](https://github.com/5ww2cw2jb7-afk/gcic_dockerized_package/releases/tag/v1.0.0)
+- [Software archive — Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25662104)
 
 ## Overview / 概要
 
@@ -93,4 +95,39 @@ GCICは非商用の学術研究および教育目的で利用できます。
 
 ## Citation / 引用方法
 
-When using GCIC in research, follow the citation instructions in [CITATION.cff](CITATION.cff) and cite the relevant data sources.
+If you use GCIC in your research, please cite the original publication,
+the specific software version used, and the relevant data sources.
+
+GCICを研究に使用した場合は、原著論文、使用したソフトウェアの
+バージョン、および関連するデータ出典を引用してください。
+
+### Original Publication / 原著論文
+
+Ohmori, Y. (2026).
+Gene-centered identification of cis-regulatory islands highlights
+regulatory landscapes complementary to motif-centric approaches.
+*BMC Genomics*, 27, 522.
+https://doi.org/10.1186/s12864-026-12846-0
+
+### Software / ソフトウェア
+
+Ohmori, Y. (2026).
+GCIC: Dockerized Shiny application for GCIC analysis
+(Version v1.0.0) [Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.25662104
+
+### Input Data / 入力データ
+
+Input FASTA and BED files for GCIC analysis.
+https://doi.org/10.5281/zenodo.18111654
+
+## Archived Versions / バージョン別アーカイブ
+
+| Version | GitHub Release | Zenodo DOI |
+|---|---|---|
+| v1.0.0 | [GitHub](https://github.com/5ww2cw2jb7-afk/gcic_dockerized_package/releases/tag/v1.0.0) | [10.5281/zenodo.25662104](https://doi.org/10.5281/zenodo.25662104) |
+
+For reproducibility, please cite the DOI of the specific version used.
+
+研究の再現性を確保するため、使用したバージョン固有のDOIを
+引用してください。
